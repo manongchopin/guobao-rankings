@@ -19,7 +19,7 @@
 
    fetchedAt 是本地抓取时间；榜单"截至"时点写在各自 section.note 里。 */
 window.SPORTS_RANKINGS = {
-  "fetchedAt": "2026-11-29T05:13:45.290Z",
+  "fetchedAt": "2026-11-30T05:50:22.829Z",
   "panels": {
     "snooker": {
       "id": "snooker",
@@ -202,13 +202,19 @@ window.SPORTS_RANKINGS = {
               "rank": 1,
               "name": "罗尼·奥沙利文",
               "en": "Ronnie O'Sullivan",
-              "total": "1,339"
+              "total": "1,341",
+              "chg": {
+                "total": 2
+              }
             },
             {
               "rank": 2,
               "name": "贾德·特鲁姆普",
               "en": "Judd Trump",
-              "total": "1,169"
+              "total": "1,171",
+              "chg": {
+                "total": 2
+              }
             },
             {
               "rank": 3,
@@ -220,7 +226,10 @@ window.SPORTS_RANKINGS = {
               "rank": 4,
               "name": "尼尔·罗伯逊",
               "en": "Neil Robertson",
-              "total": "1,055"
+              "total": "1,057",
+              "chg": {
+                "total": 2
+              }
             },
             {
               "rank": 5,
@@ -250,10 +259,7 @@ window.SPORTS_RANKINGS = {
               "rank": 9,
               "name": "马克·威廉姆斯",
               "en": "Mark J Williams",
-              "total": "711",
-              "chg": {
-                "total": 1
-              }
+              "total": "711"
             },
             {
               "rank": 10,
