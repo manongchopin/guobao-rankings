@@ -19,7 +19,7 @@
 
    fetchedAt 是本地抓取时间；榜单"截至"时点写在各自 section.note 里。 */
 window.SPORTS_RANKINGS = {
-  "fetchedAt": "2026-12-08T14:59:01.771Z",
+  "fetchedAt": "2026-12-09T01:30:04.931Z",
   "panels": {
     "snooker": {
       "id": "snooker",
@@ -479,10 +479,7 @@ window.SPORTS_RANKINGS = {
               "name": "贾德·特鲁姆普",
               "en": "Judd Trump",
               "span": "2011-2026",
-              "wins": 32,
-              "chg": {
-                "wins": 1
-              }
+              "wins": 32
             },
             {
               "rank": 5,
@@ -1081,58 +1078,37 @@ window.SPORTS_RANKINGS = {
             {
               "rank": 238,
               "name": "商竣程",
-              "points": "242",
-              "chg": {
-                "rank": -4
-              }
+              "points": "242"
             },
             {
               "rank": 271,
               "name": "周意",
-              "points": "214",
-              "chg": {
-                "rank": -5
-              }
+              "points": "214"
             },
             {
               "rank": 286,
               "name": "孙发京",
-              "points": "196",
-              "chg": {
-                "rank": 1
-              }
+              "points": "196"
             },
             {
               "rank": 374,
               "name": "崔杰",
-              "points": "138",
-              "chg": {
-                "rank": -2
-              }
+              "points": "138"
             },
             {
               "rank": 568,
               "name": "特日格乐",
-              "points": "72",
-              "chg": {
-                "rank": -5
-              }
+              "points": "72"
             },
             {
               "rank": 770,
               "name": "张天汇",
-              "points": "38",
-              "chg": {
-                "rank": -2
-              }
+              "points": "38"
             },
             {
               "rank": 853,
               "name": "刘汉屹",
-              "points": "30",
-              "chg": {
-                "rank": -3
-              }
+              "points": "30"
             }
           ],
           "compared": true
@@ -1176,27 +1152,17 @@ window.SPORTS_RANKINGS = {
             {
               "rank": 82,
               "name": "王曦雨",
-              "points": "868",
-              "chg": {
-                "rank": 1
-              }
+              "points": "868"
             },
             {
               "rank": 95,
               "name": "张帅",
-              "points": "791",
-              "chg": {
-                "rank": 9,
-                "points": 34
-              }
+              "points": "791"
             },
             {
               "rank": 147,
               "name": "施晗",
-              "points": "531",
-              "chg": {
-                "rank": -2
-              }
+              "points": "531"
             },
             {
               "rank": 167,
@@ -1206,34 +1172,22 @@ window.SPORTS_RANKINGS = {
             {
               "rank": 204,
               "name": "白卓璇",
-              "points": "374",
-              "chg": {
-                "rank": 3
-              }
+              "points": "374"
             },
             {
               "rank": 208,
               "name": "马烨欣",
-              "points": "371",
-              "chg": {
-                "rank": 2
-              }
+              "points": "371"
             },
             {
               "rank": 214,
               "name": "郭涵煜",
-              "points": "361",
-              "chg": {
-                "rank": 2
-              }
+              "points": "361"
             },
             {
               "rank": 217,
               "name": "尤晓迪",
-              "points": "360",
-              "chg": {
-                "rank": 2
-              }
+              "points": "360"
             }
           ],
           "compared": true
