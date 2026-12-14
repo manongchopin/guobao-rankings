@@ -19,7 +19,7 @@
 
    fetchedAt 是本地抓取时间；榜单"截至"时点写在各自 section.note 里。 */
 window.SPORTS_RANKINGS = {
-  "fetchedAt": "2026-12-13T09:20:54.984Z",
+  "fetchedAt": "2026-12-14T01:27:10.755Z",
   "panels": {
     "snooker": {
       "id": "snooker",
@@ -62,10 +62,7 @@ window.SPORTS_RANKINGS = {
               "name": "吴宜泽",
               "en": "Wu Yize",
               "country": "中国",
-              "points": "1,340,900",
-              "chg": {
-                "points": -8000
-              }
+              "points": "1,340,900"
             },
             {
               "rank": 2,
@@ -86,20 +83,14 @@ window.SPORTS_RANKINGS = {
               "name": "尼尔·罗伯逊",
               "en": "Neil Robertson",
               "country": "澳大利亚",
-              "points": "1,094,750",
-              "chg": {
-                "points": -1000
-              }
+              "points": "1,094,750"
             },
             {
               "rank": 5,
               "name": "马克·塞尔比",
               "en": "Mark Selby",
               "country": "英格兰",
-              "points": "1,076,250",
-              "chg": {
-                "points": -8000
-              }
+              "points": "1,076,250"
             },
             {
               "rank": 6,
@@ -113,10 +104,7 @@ window.SPORTS_RANKINGS = {
               "name": "肖恩·墨菲",
               "en": "Shaun Murphy",
               "country": "英格兰",
-              "points": "886,650",
-              "chg": {
-                "points": 250
-              }
+              "points": "886,650"
             },
             {
               "rank": 8,
@@ -130,10 +118,7 @@ window.SPORTS_RANKINGS = {
               "name": "马克·威廉姆斯",
               "en": "Mark J Williams",
               "country": "威尔士",
-              "points": "789,450",
-              "chg": {
-                "points": 3000
-              }
+              "points": "789,450"
             },
             {
               "rank": 10,
@@ -154,10 +139,7 @@ window.SPORTS_RANKINGS = {
               "name": "马克·艾伦",
               "en": "Mark Allen",
               "country": "北爱尔兰",
-              "points": "502,400",
-              "chg": {
-                "points": -500
-              }
+              "points": "502,400"
             },
             {
               "rank": 13,
@@ -171,10 +153,7 @@ window.SPORTS_RANKINGS = {
               "name": "肖国栋",
               "en": "Xiao Guodong",
               "country": "中国",
-              "points": "470,400",
-              "chg": {
-                "points": -500
-              }
+              "points": "470,400"
             },
             {
               "rank": 15,
@@ -188,10 +167,7 @@ window.SPORTS_RANKINGS = {
               "name": "阿里·卡特",
               "en": "Ali Carter",
               "country": "英格兰",
-              "points": "392,400",
-              "chg": {
-                "points": 2000
-              }
+              "points": "392,400"
             }
           ],
           "compared": true
@@ -1135,8 +1111,7 @@ window.SPORTS_RANKINGS = {
               "points": "30"
             }
           ],
-          "compared": true,
-          "stale": true
+          "compared": true
         },
         {
           "key": "chn-wta",
