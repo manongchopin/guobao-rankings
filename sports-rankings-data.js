@@ -19,7 +19,7 @@
 
    fetchedAt 是本地抓取时间；榜单"截至"时点写在各自 section.note 里。 */
 window.SPORTS_RANKINGS = {
-  "fetchedAt": "2026-12-20T00:13:30.361Z",
+  "fetchedAt": "2026-12-20T07:17:00.376Z",
   "panels": {
     "snooker": {
       "id": "snooker",
@@ -214,10 +214,7 @@ window.SPORTS_RANKINGS = {
               "rank": 3,
               "name": "约翰·希金斯",
               "en": "John Higgins",
-              "total": "1,082",
-              "chg": {
-                "total": 2
-              }
+              "total": "1,082"
             },
             {
               "rank": 4,
@@ -454,42 +451,732 @@ window.SPORTS_RANKINGS = {
           ],
           "source": "https://snookerinfo.co.uk/ranking-winners/",
           "sourceLabel": "SnookerInfo · Ranking Winners",
-          "note": "按排名赛冠军总数排序，含现役与退役球员。",
+          "note": "按排名赛冠军总数排序，含现役与退役球员。点击球员名可展开其全部冠军（年份 + 赛事）。",
           "rows": [
             {
               "rank": 1,
               "name": "罗尼·奥沙利文",
               "en": "Ronnie O'Sullivan",
               "span": "1993-2024",
-              "wins": 41
+              "wins": 41,
+              "titles": [
+                {
+                  "y": "1993",
+                  "e": "UK Championship"
+                },
+                {
+                  "y": "1994",
+                  "e": "British Open"
+                },
+                {
+                  "y": "1996",
+                  "e": "Asian Classic"
+                },
+                {
+                  "y": "1996",
+                  "e": "German Open"
+                },
+                {
+                  "y": "1997",
+                  "e": "UK Championship (2)"
+                },
+                {
+                  "y": "1998",
+                  "e": "Scottish Open"
+                },
+                {
+                  "y": "1999",
+                  "e": "China Open"
+                },
+                {
+                  "y": "2000",
+                  "e": "Scottish Open (2)"
+                },
+                {
+                  "y": "2000",
+                  "e": "China Open (2)"
+                },
+                {
+                  "y": "2001",
+                  "e": "World Championship"
+                },
+                {
+                  "y": "2001",
+                  "e": "UK Championship (3)"
+                },
+                {
+                  "y": "2003",
+                  "e": "European Open"
+                },
+                {
+                  "y": "2003",
+                  "e": "Irish Masters"
+                },
+                {
+                  "y": "2004",
+                  "e": "Welsh Open"
+                },
+                {
+                  "y": "2004",
+                  "e": "World Championship (2)"
+                },
+                {
+                  "y": "2004",
+                  "e": "Grand Prix"
+                },
+                {
+                  "y": "2005",
+                  "e": "Welsh Open (2)"
+                },
+                {
+                  "y": "2005",
+                  "e": "Irish Masters (2)"
+                },
+                {
+                  "y": "2007",
+                  "e": "UK Championship (4)"
+                },
+                {
+                  "y": "2008",
+                  "e": "World Championship (3)"
+                },
+                {
+                  "y": "2008",
+                  "e": "Northern Ireland Trophy"
+                },
+                {
+                  "y": "2009",
+                  "e": "Shanghai Masters"
+                },
+                {
+                  "y": "2012",
+                  "e": "German Masters The German Masters is a continuation of the German Open under a different name</span>\"}]]}'>(2)"
+                },
+                {
+                  "y": "2012",
+                  "e": "World Championship (4)"
+                },
+                {
+                  "y": "2013",
+                  "e": "World Championship (5)"
+                },
+                {
+                  "y": "2014",
+                  "e": "Welsh Open (3)"
+                },
+                {
+                  "y": "2014",
+                  "e": "UK Championship (5)"
+                },
+                {
+                  "y": "2016",
+                  "e": "Welsh Open (4)"
+                },
+                {
+                  "y": "2017",
+                  "e": "English Open"
+                },
+                {
+                  "y": "2017",
+                  "e": "Shanghai Masters (2)"
+                },
+                {
+                  "y": "2017",
+                  "e": "UK Championship (6)"
+                },
+                {
+                  "y": "2018",
+                  "e": "World Grand Prix"
+                },
+                {
+                  "y": "2018",
+                  "e": "Players Championship"
+                },
+                {
+                  "y": "2018",
+                  "e": "UK Championship (7)"
+                },
+                {
+                  "y": "2019",
+                  "e": "Players Championship (2)"
+                },
+                {
+                  "y": "2019",
+                  "e": "Tour Championship"
+                },
+                {
+                  "y": "2020",
+                  "e": "World Championship (6)"
+                },
+                {
+                  "y": "2021",
+                  "e": "World Grand Prix (2)"
+                },
+                {
+                  "y": "2022",
+                  "e": "World Championship (7)"
+                },
+                {
+                  "y": "2023",
+                  "e": "UK Championship (8)"
+                },
+                {
+                  "y": "2024",
+                  "e": "World Grand Prix (3)"
+                }
+              ]
             },
             {
               "rank": 2,
               "name": "斯蒂芬·亨德利",
               "en": "Stephen Hendry",
               "span": "1987-2005",
-              "wins": 36
+              "wins": 36,
+              "titles": [
+                {
+                  "y": "1987",
+                  "e": "Grand Prix"
+                },
+                {
+                  "y": "1988",
+                  "e": "British Open"
+                },
+                {
+                  "y": "1989",
+                  "e": "Asian Open"
+                },
+                {
+                  "y": "1989",
+                  "e": "Dubai Classic"
+                },
+                {
+                  "y": "1989",
+                  "e": "UK Championship"
+                },
+                {
+                  "y": "1990",
+                  "e": "World Championship"
+                },
+                {
+                  "y": "1990",
+                  "e": "Grand Prix (2)"
+                },
+                {
+                  "y": "1990",
+                  "e": "Asian Open (2)"
+                },
+                {
+                  "y": "1990",
+                  "e": "Dubai Classic (2)"
+                },
+                {
+                  "y": "1990",
+                  "e": "UK Championship (2)"
+                },
+                {
+                  "y": "1991",
+                  "e": "British Open (2)"
+                },
+                {
+                  "y": "1991",
+                  "e": "Grand Prix (3)"
+                },
+                {
+                  "y": "1992",
+                  "e": "Welsh Open"
+                },
+                {
+                  "y": "1992",
+                  "e": "World Championship (2)"
+                },
+                {
+                  "y": "1993",
+                  "e": "International Open"
+                },
+                {
+                  "y": "1993",
+                  "e": "World Championship (3)"
+                },
+                {
+                  "y": "1993",
+                  "e": "Dubai Classic (3)"
+                },
+                {
+                  "y": "1993",
+                  "e": "European Open"
+                },
+                {
+                  "y": "1994",
+                  "e": "World Championship (4)"
+                },
+                {
+                  "y": "1994",
+                  "e": "UK Championship (3)"
+                },
+                {
+                  "y": "1994",
+                  "e": "European Open (2)"
+                },
+                {
+                  "y": "1995",
+                  "e": "World Championship (5)"
+                },
+                {
+                  "y": "1995",
+                  "e": "Grand Prix (4)"
+                },
+                {
+                  "y": "1995",
+                  "e": "UK Championship (4)"
+                },
+                {
+                  "y": "1996",
+                  "e": "World Championship (6)"
+                },
+                {
+                  "y": "1996",
+                  "e": "UK Championship (5)"
+                },
+                {
+                  "y": "1997",
+                  "e": "Welsh Open (2)"
+                },
+                {
+                  "y": "1997",
+                  "e": "International Open (2)"
+                },
+                {
+                  "y": "1998",
+                  "e": "Thailand Masters (3)"
+                },
+                {
+                  "y": "1999",
+                  "e": "Scottish Open (3)"
+                },
+                {
+                  "y": "1999",
+                  "e": "World Championship (7)"
+                },
+                {
+                  "y": "1999 (Sep)",
+                  "e": "British Open (3)"
+                },
+                {
+                  "y": "2001",
+                  "e": "European Open (3)"
+                },
+                {
+                  "y": "2003",
+                  "e": "Welsh Open (3)"
+                },
+                {
+                  "y": "2003",
+                  "e": "British Open (4)"
+                },
+                {
+                  "y": "2005",
+                  "e": "Malta Cup (4)"
+                }
+              ]
             },
             {
               "rank": 3,
               "name": "约翰·希金斯",
               "en": "John Higgins",
               "span": "1994-2025",
-              "wins": 33
+              "wins": 33,
+              "titles": [
+                {
+                  "y": "1994",
+                  "e": "Grand Prix"
+                },
+                {
+                  "y": "1995",
+                  "e": "International Open"
+                },
+                {
+                  "y": "1995",
+                  "e": "British Open"
+                },
+                {
+                  "y": "1995",
+                  "e": "German Open"
+                },
+                {
+                  "y": "1996",
+                  "e": "International Open (2)"
+                },
+                {
+                  "y": "1997",
+                  "e": "European Open"
+                },
+                {
+                  "y": "1997",
+                  "e": "German Open (2)"
+                },
+                {
+                  "y": "1998",
+                  "e": "British Open (2)"
+                },
+                {
+                  "y": "1998",
+                  "e": "World Snooker Championship"
+                },
+                {
+                  "y": "1998",
+                  "e": "UK Championship"
+                },
+                {
+                  "y": "1999",
+                  "e": "China International"
+                },
+                {
+                  "y": "1999",
+                  "e": "Grand Prix (2)"
+                },
+                {
+                  "y": "2000",
+                  "e": "Welsh Open"
+                },
+                {
+                  "y": "2000",
+                  "e": "UK Championship (2)"
+                },
+                {
+                  "y": "2001",
+                  "e": "British Open (3)"
+                },
+                {
+                  "y": "2004",
+                  "e": "British Open (4)"
+                },
+                {
+                  "y": "2005",
+                  "e": "Grand Prix (3)"
+                },
+                {
+                  "y": "2007",
+                  "e": "World Snooker Championship (2)"
+                },
+                {
+                  "y": "2008",
+                  "e": "Grand Prix (4)"
+                },
+                {
+                  "y": "2009",
+                  "e": "World Snooker Championship (3)"
+                },
+                {
+                  "y": "2010",
+                  "e": "Welsh Open (2)"
+                },
+                {
+                  "y": "2010",
+                  "e": "UK Championship (3)"
+                },
+                {
+                  "y": "2011",
+                  "e": "Welsh Open (3)"
+                },
+                {
+                  "y": "2011",
+                  "e": "World Snooker Championship (4)"
+                },
+                {
+                  "y": "2012",
+                  "e": "Shanghai Masters"
+                },
+                {
+                  "y": "2015",
+                  "e": "Welsh Open (4)"
+                },
+                {
+                  "y": "2015",
+                  "e": "Australian Goldfields Open"
+                },
+                {
+                  "y": "2015",
+                  "e": "International Championship"
+                },
+                {
+                  "y": "2017",
+                  "e": "Indian Open"
+                },
+                {
+                  "y": "2018",
+                  "e": "Welsh Open (5)"
+                },
+                {
+                  "y": "2021",
+                  "e": "Players Championship"
+                },
+                {
+                  "y": "2025",
+                  "e": "World Open (5)"
+                },
+                {
+                  "y": "2025",
+                  "e": "Tour Championship"
+                }
+              ]
             },
             {
               "rank": 4,
               "name": "贾德·特鲁姆普",
               "en": "Judd Trump",
               "span": "2011-2026",
-              "wins": 32
+              "wins": 32,
+              "titles": [
+                {
+                  "y": "2011",
+                  "e": "China Open"
+                },
+                {
+                  "y": "2011",
+                  "e": "UK Championship"
+                },
+                {
+                  "y": "2012",
+                  "e": "International Championship"
+                },
+                {
+                  "y": "2014",
+                  "e": "Australian Goldfields Open"
+                },
+                {
+                  "y": "2016",
+                  "e": "China Open (2)"
+                },
+                {
+                  "y": "2016",
+                  "e": "European Masters"
+                },
+                {
+                  "y": "2017",
+                  "e": "Players Championship"
+                },
+                {
+                  "y": "2017",
+                  "e": "European Masters (2)"
+                },
+                {
+                  "y": "2018",
+                  "e": "Northern Ireland Open"
+                },
+                {
+                  "y": "2019",
+                  "e": "World Grand Prix (2)"
+                },
+                {
+                  "y": "2019",
+                  "e": "World Snooker Championship"
+                },
+                {
+                  "y": "2019",
+                  "e": "International Championship (2)"
+                },
+                {
+                  "y": "2019",
+                  "e": "World Open"
+                },
+                {
+                  "y": "2019",
+                  "e": "Northern Ireland Open (2)"
+                },
+                {
+                  "y": "2020",
+                  "e": "German Masters"
+                },
+                {
+                  "y": "2020",
+                  "e": "Players Championship (2)"
+                },
+                {
+                  "y": "2020",
+                  "e": "Gibraltar Open"
+                },
+                {
+                  "y": "2020",
+                  "e": "English Open"
+                },
+                {
+                  "y": "2020",
+                  "e": "Northern Ireland Open (3)"
+                },
+                {
+                  "y": "2020",
+                  "e": "World Grand Prix (3)"
+                },
+                {
+                  "y": "2021",
+                  "e": "German Masters (2)"
+                },
+                {
+                  "y": "2021",
+                  "e": "Gibraltar Open (2)"
+                },
+                {
+                  "y": "2022",
+                  "e": "Turkish Masters"
+                },
+                {
+                  "y": "2023",
+                  "e": "English Open (2)"
+                },
+                {
+                  "y": "2023",
+                  "e": "Wuhan Open"
+                },
+                {
+                  "y": "2023",
+                  "e": "Northern Ireland Open (4)"
+                },
+                {
+                  "y": "2024",
+                  "e": "German Masters (3)"
+                },
+                {
+                  "y": "2024",
+                  "e": "World Open (2)"
+                },
+                {
+                  "y": "2024",
+                  "e": "Saudi Arabia Snooker Masters"
+                },
+                {
+                  "y": "2024",
+                  "e": "UK Championship (2)"
+                },
+                {
+                  "y": "2026",
+                  "e": "German Masters (4)"
+                },
+                {
+                  "y": "2026",
+                  "e": "UK Championship (3)"
+                }
+              ]
             },
             {
               "rank": 5,
               "name": "史蒂夫·戴维斯",
               "en": "Steve Davis",
               "span": "1981-1995",
-              "wins": 28
+              "wins": 28,
+              "titles": [
+                {
+                  "y": "1981",
+                  "e": "World Championship"
+                },
+                {
+                  "y": "1983",
+                  "e": "World Championship (2)"
+                },
+                {
+                  "y": "1983",
+                  "e": "International Open"
+                },
+                {
+                  "y": "1984",
+                  "e": "The Classic"
+                },
+                {
+                  "y": "1984",
+                  "e": "World Championship (3)"
+                },
+                {
+                  "y": "1984",
+                  "e": "International Open (2)"
+                },
+                {
+                  "y": "1984",
+                  "e": "UK Championship"
+                },
+                {
+                  "y": "1985",
+                  "e": "Grand Prix"
+                },
+                {
+                  "y": "1985",
+                  "e": "UK Championship (2)"
+                },
+                {
+                  "y": "1986",
+                  "e": "British Open"
+                },
+                {
+                  "y": "1986",
+                  "e": "UK Championship (3)"
+                },
+                {
+                  "y": "1987",
+                  "e": "The Classic (2)"
+                },
+                {
+                  "y": "1987",
+                  "e": "World Championship (4)"
+                },
+                {
+                  "y": "1987",
+                  "e": "International Open (3)"
+                },
+                {
+                  "y": "1987",
+                  "e": "UK Championship (4)"
+                },
+                {
+                  "y": "1988",
+                  "e": "The Classic (3)"
+                },
+                {
+                  "y": "1988",
+                  "e": "World Championship (5)"
+                },
+                {
+                  "y": "1988",
+                  "e": "International Open (4)"
+                },
+                {
+                  "y": "1988",
+                  "e": "Grand Prix (2)"
+                },
+                {
+                  "y": "1989",
+                  "e": "World Championship (6)"
+                },
+                {
+                  "y": "1989",
+                  "e": "International Open (5)"
+                },
+                {
+                  "y": "1989",
+                  "e": "Grand Prix (3)"
+                },
+                {
+                  "y": "1992",
+                  "e": "The Classic (4)"
+                },
+                {
+                  "y": "1992",
+                  "e": "Asian Open"
+                },
+                {
+                  "y": "1993",
+                  "e": "European Open"
+                },
+                {
+                  "y": "1993",
+                  "e": "British Open (2)"
+                },
+                {
+                  "y": "1994",
+                  "e": "Welsh Open"
+                },
+                {
+                  "y": "1995",
+                  "e": "Welsh Open (2)"
+                }
+              ]
             },
             {
               "rank": 6,
@@ -503,28 +1190,356 @@ window.SPORTS_RANKINGS = {
               "name": "尼尔·罗伯逊",
               "en": "Neil Robertson",
               "span": "2006-2025",
-              "wins": 26
+              "wins": 26,
+              "titles": [
+                {
+                  "y": "2006",
+                  "e": "Grand Prix"
+                },
+                {
+                  "y": "2007",
+                  "e": "Welsh Open"
+                },
+                {
+                  "y": "2008",
+                  "e": "Bahrain Championship"
+                },
+                {
+                  "y": "2009",
+                  "e": "Grand Prix (2)"
+                },
+                {
+                  "y": "2010",
+                  "e": "World Championship"
+                },
+                {
+                  "y": "2010",
+                  "e": "(3)</small> !\" about=\"#mwt727\" typeof=\"mw:Transclusion\" id=\"mwBio\" data-mw='{\"parts\":[{\"template\":{\"target\":{\"wt\":\"sort\",\"href\":\"./Template:Sort\"},\"params\":{\"1\":{\"wt\":\"Grand Prix <small>(3)</small>\"},\"2\":{\"wt\":\"[[World Open (snooker)|World Open]] <small>(3)</small>\"}},\"i\":0}}]}'> World Open (3)"
+                },
+                {
+                  "y": "2013",
+                  "e": "China Open"
+                },
+                {
+                  "y": "2013",
+                  "e": "Wuxi Classic"
+                },
+                {
+                  "y": "2013",
+                  "e": "UK Championship"
+                },
+                {
+                  "y": "2014",
+                  "e": "Wuxi Classic (2)"
+                },
+                {
+                  "y": "2015",
+                  "e": "UK Championship (2)"
+                },
+                {
+                  "y": "2016",
+                  "e": "Riga Masters"
+                },
+                {
+                  "y": "2017",
+                  "e": "Scottish Open"
+                },
+                {
+                  "y": "2018",
+                  "e": "Riga Masters (2)"
+                },
+                {
+                  "y": "2019",
+                  "e": "Welsh Open (2)"
+                },
+                {
+                  "y": "2019",
+                  "e": "China Open (2)"
+                },
+                {
+                  "y": "2020",
+                  "e": "European Masters"
+                },
+                {
+                  "y": "2020",
+                  "e": "World Grand Prix"
+                },
+                {
+                  "y": "2020",
+                  "e": "UK Championship (3)"
+                },
+                {
+                  "y": "2021",
+                  "e": "Tour Championship"
+                },
+                {
+                  "y": "2021",
+                  "e": "English Open"
+                },
+                {
+                  "y": "2022",
+                  "e": "Players Championship"
+                },
+                {
+                  "y": "2022",
+                  "e": "Tour Championship (2)"
+                },
+                {
+                  "y": "2024",
+                  "e": "English Open (2)"
+                },
+                {
+                  "y": "2025",
+                  "e": "World Grand Prix (2)"
+                },
+                {
+                  "y": "2025",
+                  "e": "Saudi Arabia Snooker Masters"
+                }
+              ]
             },
             {
               "rank": 8,
               "name": "马克·塞尔比",
               "en": "Mark Selby",
               "span": "2008-2026",
-              "wins": 26
+              "wins": 26,
+              "titles": [
+                {
+                  "y": "2008",
+                  "e": "Welsh Open"
+                },
+                {
+                  "y": "2011",
+                  "e": "Shanghai Masters"
+                },
+                {
+                  "y": "2012",
+                  "e": "UK Championship"
+                },
+                {
+                  "y": "2014",
+                  "e": "World Snooker Championship"
+                },
+                {
+                  "y": "2015",
+                  "e": "German Masters"
+                },
+                {
+                  "y": "2015",
+                  "e": "China Open"
+                },
+                {
+                  "y": "2016",
+                  "e": "World Snooker Championship (2)"
+                },
+                {
+                  "y": "2016",
+                  "e": "Paul Hunter Classic"
+                },
+                {
+                  "y": "2016",
+                  "e": "International Championship"
+                },
+                {
+                  "y": "2016",
+                  "e": "UK Championship (2)"
+                },
+                {
+                  "y": "2017",
+                  "e": "China Open (2)"
+                },
+                {
+                  "y": "2017",
+                  "e": "World Snooker Championship (3)"
+                },
+                {
+                  "y": "2017",
+                  "e": "International Championship (2)"
+                },
+                {
+                  "y": "2018",
+                  "e": "China Open (3)"
+                },
+                {
+                  "y": "2018",
+                  "e": "China Championship"
+                },
+                {
+                  "y": "2019",
+                  "e": "English Open"
+                },
+                {
+                  "y": "2019",
+                  "e": "Scottish Open"
+                },
+                {
+                  "y": "2020",
+                  "e": "European Masters"
+                },
+                {
+                  "y": "2020",
+                  "e": "Scottish Open (2)"
+                },
+                {
+                  "y": "2021",
+                  "e": "World Snooker Championship (4)"
+                },
+                {
+                  "y": "2022",
+                  "e": "English Open (2)"
+                },
+                {
+                  "y": "2023",
+                  "e": "WST Classic"
+                },
+                {
+                  "y": "2024",
+                  "e": "British Open"
+                },
+                {
+                  "y": "2025",
+                  "e": "Welsh Open (2)"
+                },
+                {
+                  "y": "2025",
+                  "e": "UK Championship (3)"
+                },
+                {
+                  "y": "2026",
+                  "e": "China Open (4)"
+                }
+              ]
             },
             {
               "rank": 9,
               "name": "丁俊晖",
               "en": "Ding Junhui",
               "span": "2005-2024",
-              "wins": 15
+              "wins": 15,
+              "titles": [
+                {
+                  "y": "2005",
+                  "e": "China Open"
+                },
+                {
+                  "y": "2005",
+                  "e": "UK Championship"
+                },
+                {
+                  "y": "2006",
+                  "e": "Northern Ireland Trophy"
+                },
+                {
+                  "y": "2009",
+                  "e": "UK Championship (2)"
+                },
+                {
+                  "y": "2012",
+                  "e": "Welsh Open"
+                },
+                {
+                  "y": "2013",
+                  "e": "Players Tour Championship Finals"
+                },
+                {
+                  "y": "2013",
+                  "e": "Shanghai Masters"
+                },
+                {
+                  "y": "2013",
+                  "e": "Indian Open"
+                },
+                {
+                  "y": "2013",
+                  "e": "International Championship"
+                },
+                {
+                  "y": "2014",
+                  "e": "German Masters"
+                },
+                {
+                  "y": "2014",
+                  "e": "China Open (2)"
+                },
+                {
+                  "y": "2016",
+                  "e": "Shanghai Masters (2)"
+                },
+                {
+                  "y": "2017",
+                  "e": "World Open"
+                },
+                {
+                  "y": "2019",
+                  "e": "UK Championship (3)"
+                },
+                {
+                  "y": "2024",
+                  "e": "International Championship (2)"
+                }
+              ]
             },
             {
               "rank": 10,
               "name": "肖恩·墨菲",
               "en": "Shaun Murphy",
               "span": "2005-2025",
-              "wins": 13
+              "wins": 13,
+              "titles": [
+                {
+                  "y": "2005",
+                  "e": "World Snooker Championship"
+                },
+                {
+                  "y": "2007",
+                  "e": "Malta Cup"
+                },
+                {
+                  "y": "2008",
+                  "e": "UK Championship"
+                },
+                {
+                  "y": "2011",
+                  "e": "Players Tour Championship Finals"
+                },
+                {
+                  "y": "2014",
+                  "e": "World Open"
+                },
+                {
+                  "y": "2016",
+                  "e": "World Grand Prix"
+                },
+                {
+                  "y": "2017",
+                  "e": "Gibraltar Open"
+                },
+                {
+                  "y": "2019",
+                  "e": "China Championship"
+                },
+                {
+                  "y": "2020",
+                  "e": "Welsh Open"
+                },
+                {
+                  "y": "2023",
+                  "e": "Players Championship (2)"
+                },
+                {
+                  "y": "2023",
+                  "e": "Tour Championship"
+                },
+                {
+                  "y": "2023",
+                  "e": "Championship League"
+                },
+                {
+                  "y": "2025",
+                  "e": "British Open"
+                }
+              ]
             },
             {
               "rank": 11,
@@ -538,35 +1553,233 @@ window.SPORTS_RANKINGS = {
               "name": "凯伦·威尔逊",
               "en": "Kyren Wilson",
               "span": "2015-2026",
-              "wins": 12
+              "wins": 12,
+              "titles": [
+                {
+                  "y": "2015",
+                  "e": "Shanghai Masters"
+                },
+                {
+                  "y": "2018",
+                  "e": "Paul Hunter Classic"
+                },
+                {
+                  "y": "2019",
+                  "e": "German Masters"
+                },
+                {
+                  "y": "2020",
+                  "e": "Championship League"
+                },
+                {
+                  "y": "2022",
+                  "e": "European Masters"
+                },
+                {
+                  "y": "2024",
+                  "e": "World Snooker Championship"
+                },
+                {
+                  "y": "2024",
+                  "e": "Xi'an Grand Prix"
+                },
+                {
+                  "y": "2024",
+                  "e": "Northern Ireland Open"
+                },
+                {
+                  "y": "2025",
+                  "e": "German Masters (2)"
+                },
+                {
+                  "y": "2025",
+                  "e": "Players Championship"
+                },
+                {
+                  "y": "2026",
+                  "e": "Northern Ireland Open (2)"
+                },
+                {
+                  "y": "2026",
+                  "e": "International Championship"
+                }
+              ]
             },
             {
               "rank": 13,
               "name": "吉米·怀特",
               "en": "Jimmy White",
               "span": "1986-2004",
-              "wins": 10
+              "wins": 10,
+              "titles": [
+                {
+                  "y": "1986",
+                  "e": "The Classic"
+                },
+                {
+                  "y": "1986",
+                  "e": "Grand Prix"
+                },
+                {
+                  "y": "1987",
+                  "e": "British Open"
+                },
+                {
+                  "y": "1988",
+                  "e": "Canadian Masters"
+                },
+                {
+                  "y": "1991",
+                  "e": "The Classic (2)"
+                },
+                {
+                  "y": "1992",
+                  "e": "European Open"
+                },
+                {
+                  "y": "1992",
+                  "e": "British Open (2)"
+                },
+                {
+                  "y": "1992",
+                  "e": "Grand Prix (2)"
+                },
+                {
+                  "y": "1992",
+                  "e": "UK Championship"
+                },
+                {
+                  "y": "2004",
+                  "e": "Players Championship"
+                }
+              ]
             },
             {
               "rank": 14,
               "name": "彼得·艾伯顿",
               "en": "Peter Ebdon",
               "span": "1993-2012",
-              "wins": 9
+              "wins": 9,
+              "titles": [
+                {
+                  "y": "1993",
+                  "e": "Grand Prix"
+                },
+                {
+                  "y": "1997",
+                  "e": "Thailand Open"
+                },
+                {
+                  "y": "2000",
+                  "e": "British Open"
+                },
+                {
+                  "y": "2001",
+                  "e": "Scottish Open"
+                },
+                {
+                  "y": "2002",
+                  "e": "World Snooker Championship"
+                },
+                {
+                  "y": "2004",
+                  "e": "Irish Masters"
+                },
+                {
+                  "y": "2006",
+                  "e": "UK Championship"
+                },
+                {
+                  "y": "2009",
+                  "e": "China Open"
+                },
+                {
+                  "y": "2012",
+                  "e": "China Open (2)"
+                }
+              ]
             },
             {
               "rank": 15,
               "name": "约翰·帕罗特",
               "en": "John Parrott",
               "span": "1989-1996",
-              "wins": 9
+              "wins": 9,
+              "titles": [
+                {
+                  "y": "1989",
+                  "e": "European Open"
+                },
+                {
+                  "y": "1990",
+                  "e": "European Open (2)"
+                },
+                {
+                  "y": "1991",
+                  "e": "World Snooker Championship"
+                },
+                {
+                  "y": "1991",
+                  "e": "Dubai Classic"
+                },
+                {
+                  "y": "1991",
+                  "e": "UK Championship"
+                },
+                {
+                  "y": "1992",
+                  "e": "Dubai Classic (2)"
+                },
+                {
+                  "y": "1994",
+                  "e": "International Open"
+                },
+                {
+                  "y": "1995",
+                  "e": "Thailand Classic (3)"
+                },
+                {
+                  "y": "1996",
+                  "e": "European Open (3)"
+                }
+              ]
             },
             {
               "rank": 16,
               "name": "阿里·卡特",
               "en": "Allister Carter",
               "span": "2009-2026",
-              "wins": 7
+              "wins": 7,
+              "titles": [
+                {
+                  "y": "2009",
+                  "e": "Welsh Open"
+                },
+                {
+                  "y": "2010",
+                  "e": "Shanghai Masters"
+                },
+                {
+                  "y": "2013",
+                  "e": "German Masters"
+                },
+                {
+                  "y": "2016",
+                  "e": "World Open"
+                },
+                {
+                  "y": "2023",
+                  "e": "German Masters (2)"
+                },
+                {
+                  "y": "2024",
+                  "e": "Championship League"
+                },
+                {
+                  "y": "2026",
+                  "e": "English Open"
+                }
+              ]
             }
           ],
           "compared": true
