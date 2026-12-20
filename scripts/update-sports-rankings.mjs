@@ -205,18 +205,34 @@ async function rankingWinners() {
   return list;
 }
 
-function championsFrom(list) {
-  return list.slice(0, 16).map((r, i) => {
+async function championsFrom(list) {
+  const top = list.slice(0, 16);
+  const out = [];
+  for (let i = 0; i < top.length; i++) {
+    const r = top[i];
     const n = displayName(r.name);
-    const out = { rank: i + 1, name: n.name };
-    if (n.en) out.en = n.en;
-    out.span = r.span;
-    out.wins = r.wins;
-    return out;
-  });
+    const row = { rank: i + 1, name: n.name };
+    if (n.en) row.en = n.en;
+    row.span = r.span;
+    row.wins = r.wins;
+    try {
+      const titles = await titlesFor(r.name);
+      if (titles.length) row.titles = titles;
+      if (titles.length && titles.length !== r.wins) {
+        console.warn(`  · ${r.name} 明细 ${titles.length} 条，与冠军表 ${r.wins} 条不一致（以快照为准）`);
+      }
+    } catch (e) {
+      console.warn(`  · ${r.name} 夺冠明细抓取失败：${e.message}`);
+    }
+    out.push(row);
+  }
+  if (!out.some((r) => r.titles)) throw new Error("全部球员缺夺冠明细");
+  return out;
 }
 
-/* 维基：某球员的排名赛夺冠明细 */
+/* 维基：某球员的排名赛夺冠明细。
+   新老球员的表头写法不完全一致（Championship / Tournament、Winner / Won），
+   所以按表头定位列，找不到 Outcome 列时退回第一列；年份列缺失时退回第 3 列。 */
 async function wikiTitles(wiki) {
   const html = await get(`https://en.wikipedia.org/wiki/${wiki}`);
   const m = html.match(/<h[23][^>]*id="Ranking_finals[^"]*"[^>]*>[\s\S]*?<\/h[23]>/);
@@ -224,12 +240,43 @@ async function wikiTitles(wiki) {
   const seg = html.slice(m.index + m[0].length);
   for (const t of tables(seg)) {
     const head = stripTags(t.slice(0, 2000));
-    if (!/Championship/.test(head) || !/Opponent/.test(head) || !/Score/.test(head)) continue;
-    return rowsOf(t).slice(1)
-      .filter((c) => c.length >= 6 && String(c[0]).toLowerCase() === "winner")
-      .map((c) => ({ y: c[2], e: c[3] }));
+    if (!/Championship|Tournament/.test(head) || !/Opponent/.test(head) || !/Score/.test(head)) continue;
+    const rows = rowsOf(t);
+    if (rows.length < 2) continue;
+    const cols = rows[0].map((h) => h.toLowerCase());
+    const iOutcome = cols.findIndex((h) => /outcome|result/.test(h));
+    const iYear = cols.findIndex((h) => /^(year|season)$/.test(h));
+    const iEvent = cols.findIndex((h) => /championship|tournament/.test(h));
+    const out = [];
+    for (const c of rows.slice(1)) {
+      const outcome = String(iOutcome >= 0 ? c[iOutcome] : c[0] || "").trim().toLowerCase();
+      if (outcome !== "winner" && outcome !== "won") continue;
+      const y = c[iYear >= 0 ? iYear : 2];
+      const e = c[iEvent >= 0 ? iEvent : 3];
+      if (y && e) out.push({ y, e });
+    }
+    if (out.length) return out;
   }
   throw new Error("找不到夺冠表");
+}
+
+/* 用映射里的条目，再退回「姓名」和「姓名_(snooker)」两种常见写法 */
+async function titlesFor(name) {
+  const cands = [];
+  if (names.wikiTitles && names.wikiTitles[name]) cands.push(names.wikiTitles[name]);
+  cands.push(name.replace(/ /g, "_"));
+  cands.push(name.replace(/ /g, "_") + "_(snooker)");
+  let lastErr;
+  const tried = new Set();
+  for (const c of cands) {
+    if (tried.has(c)) continue;
+    tried.add(c);
+    try {
+      const t = await wikiTitles(c);
+      if (t.length) return t;
+    } catch (e) { lastErr = e; }
+  }
+  throw lastErr || new Error("抓不到夺冠明细");
 }
 
 async function chinaPlayers(list) {
@@ -246,7 +293,7 @@ async function chinaPlayers(list) {
       wins: r.wins
     };
     try {
-      row.titles = await wikiTitles(names.wikiTitles[r.name] || r.name.replace(/ /g, "_"));
+      row.titles = await titlesFor(r.name);
     } catch (e) {
       console.warn(`  · ${r.name} 夺冠明细抓取失败：${e.message}`);
     }
@@ -446,9 +493,9 @@ const SPEC = [
   }, async () => maxesFrom(await snookerInfo())],
 
   ["snooker", "champ", {
-    title: "排名赛冠军 · 世界", sub: "历史累计 · 前 16", wide: false, columns: COLS.champ,
+    title: "排名赛冠军 · 世界", sub: "历史累计 · 前 16 · 点名字看明细", wide: false, columns: COLS.champ,
     source: "https://snookerinfo.co.uk/ranking-winners/", sourceLabel: "SnookerInfo · Ranking Winners",
-    note: "按排名赛冠军总数排序，含现役与退役球员。"
+    note: "按排名赛冠军总数排序，含现役与退役球员。点击球员名可展开其全部冠军（年份 + 赛事）。"
   }, async () => championsFrom(await rankingWinners())],
 
   ["snooker", "china", {
@@ -511,12 +558,12 @@ async function loadPrev() {
   }
 }
 
-const DEFAULT_HEADER = `/* 体育排名：榜单数据（由 scripts/update-sports-rankings.mjs 每周自动生成，勿手改）
+const DEFAULT_HEADER = `/* 体育排名：榜单数据（由 scripts/update-sports-rankings.mjs 每日自动生成，勿手改）
    页面：sports-rankings.html
 
    section.wide = true 占满整行，否则两表并排。
    columns 的 c 决定列样式：rank / player / country / span / points
-   rows.name 是显示名（中文），rows.en 是外文原名，rows.titles 是夺冠明细。
+   rows.name 是显示名（中文），rows.en 是外文原名，rows.titles 是夺冠明细（世界榜与中国球员表都有）。
    fetchedAt 是本地抓取时间；榜单"截至"时点写在各 section.note 里。 */
 
 `;

@@ -14,7 +14,7 @@
    rows 里：
      name  显示名（中文）
      en    外文原名（中国球员留空）
-     titles  （仅中国球员）该球员的排名赛冠军列表，点击名字展开
+     titles  （世界榜前 16 与中国球员表）该球员的排名赛冠军列表，点击名字展开
      region  （仅中国香港）地区标注
 
    fetchedAt 是本地抓取时间；榜单"截至"时点写在各自 section.note 里。 */
@@ -428,7 +428,7 @@ window.SPORTS_RANKINGS = {
         {
           "key": "champ",
           "title": "排名赛冠军 · 世界",
-          "sub": "历史累计 · 前 16",
+          "sub": "历史累计 · 前 16 · 点名字看明细",
           "wide": false,
           "columns": [
             {
