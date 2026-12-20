@@ -19,7 +19,7 @@
 
    fetchedAt 是本地抓取时间；榜单"截至"时点写在各自 section.note 里。 */
 window.SPORTS_RANKINGS = {
-  "fetchedAt": "2026-12-20T18:00:35.529Z",
+  "fetchedAt": "2026-12-20T22:55:54.597Z",
   "panels": {
     "snooker": {
       "id": "snooker",
@@ -62,14 +62,20 @@ window.SPORTS_RANKINGS = {
               "name": "吴宜泽",
               "en": "Wu Yize",
               "country": "中国",
-              "points": "1,340,900"
+              "points": "1,395,900",
+              "chg": {
+                "points": 55000
+              }
             },
             {
               "rank": 2,
               "name": "赵心童",
               "en": "Zhao Xintong",
               "country": "中国",
-              "points": "1,296,300"
+              "points": "1,305,300",
+              "chg": {
+                "points": 9000
+              }
             },
             {
               "rank": 3,
@@ -83,7 +89,10 @@ window.SPORTS_RANKINGS = {
               "name": "尼尔·罗伯逊",
               "en": "Neil Robertson",
               "country": "澳大利亚",
-              "points": "1,094,750"
+              "points": "1,098,350",
+              "chg": {
+                "points": 3600
+              }
             },
             {
               "rank": 5,
@@ -97,28 +106,40 @@ window.SPORTS_RANKINGS = {
               "name": "约翰·希金斯",
               "en": "John Higgins",
               "country": "苏格兰",
-              "points": "961,750"
+              "points": "977,350",
+              "chg": {
+                "points": 15600
+              }
             },
             {
               "rank": 7,
               "name": "肖恩·墨菲",
               "en": "Shaun Murphy",
               "country": "英格兰",
-              "points": "886,650"
+              "points": "881,250",
+              "chg": {
+                "points": -5400
+              }
             },
             {
               "rank": 8,
               "name": "凯伦·威尔逊",
               "en": "Kyren Wilson",
               "country": "英格兰",
-              "points": "838,550"
+              "points": "846,350",
+              "chg": {
+                "points": 7800
+              }
             },
             {
               "rank": 9,
               "name": "马克·威廉姆斯",
               "en": "Mark J Williams",
               "country": "威尔士",
-              "points": "789,450"
+              "points": "802,650",
+              "chg": {
+                "points": 13200
+              }
             },
             {
               "rank": 10,
@@ -139,35 +160,49 @@ window.SPORTS_RANKINGS = {
               "name": "马克·艾伦",
               "en": "Mark Allen",
               "country": "北爱尔兰",
-              "points": "502,400"
+              "points": "490,400",
+              "chg": {
+                "points": -12000
+              }
             },
             {
               "rank": 13,
               "name": "克里斯·沃克林",
               "en": "Chris Wakelin",
               "country": "英格兰",
-              "points": "490,150"
+              "points": "482,350",
+              "chg": {
+                "points": -7800
+              }
             },
             {
               "rank": 14,
-              "name": "肖国栋",
-              "en": "Xiao Guodong",
-              "country": "中国",
-              "points": "470,400"
-            },
-            {
-              "rank": 15,
               "name": "常冰玉",
               "en": "Chang Bingyu",
               "country": "中国",
-              "points": "445,700"
+              "points": "451,100",
+              "chg": {
+                "rank": 1,
+                "points": 5400
+              }
+            },
+            {
+              "rank": 15,
+              "name": "肖国栋",
+              "en": "Xiao Guodong",
+              "country": "中国",
+              "points": "449,400",
+              "chg": {
+                "rank": -1,
+                "points": -21000
+              }
             },
             {
               "rank": 16,
-              "name": "阿里·卡特",
-              "en": "Ali Carter",
-              "country": "英格兰",
-              "points": "392,400"
+              "name": "Zhou Yuelong",
+              "country": "中国",
+              "points": "402,300",
+              "isNew": true
             }
           ],
           "compared": true
@@ -1813,7 +1848,7 @@ window.SPORTS_RANKINGS = {
           ],
           "source": "https://snookerinfo.co.uk/ranking-winners/",
           "sourceLabel": "SnookerInfo · Ranking Winners",
-          "note": "合计 34 个排名赛冠军。点击球员名可展开其全部冠军（年份 + 赛事）。",
+          "note": "合计 35 个排名赛冠军。点击球员名可展开其全部冠军（年份 + 赛事）。",
           "rows": [
             {
               "rank": 1,
@@ -1917,6 +1952,34 @@ window.SPORTS_RANKINGS = {
             },
             {
               "rank": 3,
+              "name": "吴宜泽",
+              "span": "2025-2026",
+              "wins": 4,
+              "titles": [
+                {
+                  "y": "2025",
+                  "e": "International Championship"
+                },
+                {
+                  "y": "2026",
+                  "e": "World Snooker Championship"
+                },
+                {
+                  "y": "2026",
+                  "e": "Shenzhen Open"
+                },
+                {
+                  "y": "2026",
+                  "e": "Scottish Open"
+                }
+              ],
+              "chg": {
+                "rank": 1,
+                "wins": 1
+              }
+            },
+            {
+              "rank": 4,
               "name": "傅家俊",
               "region": "中国香港",
               "span": "2007-2016",
@@ -1934,27 +1997,10 @@ window.SPORTS_RANKINGS = {
                   "y": "2016",
                   "e": "Scottish Open"
                 }
-              ]
-            },
-            {
-              "rank": 4,
-              "name": "吴宜泽",
-              "span": "2025-2026",
-              "wins": 3,
-              "titles": [
-                {
-                  "y": "2025",
-                  "e": "International Championship"
-                },
-                {
-                  "y": "2026",
-                  "e": "World Snooker Championship"
-                },
-                {
-                  "y": "2026",
-                  "e": "Shenzhen Open"
-                }
-              ]
+              ],
+              "chg": {
+                "rank": -1
+              }
             },
             {
               "rank": 5,
