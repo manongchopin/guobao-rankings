@@ -19,7 +19,7 @@
 
    fetchedAt 是本地抓取时间；榜单"截至"时点写在各自 section.note 里。 */
 window.SPORTS_RANKINGS = {
-  "fetchedAt": "2026-12-20T22:55:54.597Z",
+  "fetchedAt": "2026-12-21T02:53:54.129Z",
   "panels": {
     "snooker": {
       "id": "snooker",
@@ -62,20 +62,14 @@ window.SPORTS_RANKINGS = {
               "name": "吴宜泽",
               "en": "Wu Yize",
               "country": "中国",
-              "points": "1,395,900",
-              "chg": {
-                "points": 55000
-              }
+              "points": "1,395,900"
             },
             {
               "rank": 2,
               "name": "赵心童",
               "en": "Zhao Xintong",
               "country": "中国",
-              "points": "1,305,300",
-              "chg": {
-                "points": 9000
-              }
+              "points": "1,305,300"
             },
             {
               "rank": 3,
@@ -89,10 +83,7 @@ window.SPORTS_RANKINGS = {
               "name": "尼尔·罗伯逊",
               "en": "Neil Robertson",
               "country": "澳大利亚",
-              "points": "1,098,350",
-              "chg": {
-                "points": 3600
-              }
+              "points": "1,098,350"
             },
             {
               "rank": 5,
@@ -106,40 +97,28 @@ window.SPORTS_RANKINGS = {
               "name": "约翰·希金斯",
               "en": "John Higgins",
               "country": "苏格兰",
-              "points": "977,350",
-              "chg": {
-                "points": 15600
-              }
+              "points": "977,350"
             },
             {
               "rank": 7,
               "name": "肖恩·墨菲",
               "en": "Shaun Murphy",
               "country": "英格兰",
-              "points": "881,250",
-              "chg": {
-                "points": -5400
-              }
+              "points": "881,250"
             },
             {
               "rank": 8,
               "name": "凯伦·威尔逊",
               "en": "Kyren Wilson",
               "country": "英格兰",
-              "points": "846,350",
-              "chg": {
-                "points": 7800
-              }
+              "points": "846,350"
             },
             {
               "rank": 9,
               "name": "马克·威廉姆斯",
               "en": "Mark J Williams",
               "country": "威尔士",
-              "points": "802,650",
-              "chg": {
-                "points": 13200
-              }
+              "points": "802,650"
             },
             {
               "rank": 10,
@@ -160,49 +139,34 @@ window.SPORTS_RANKINGS = {
               "name": "马克·艾伦",
               "en": "Mark Allen",
               "country": "北爱尔兰",
-              "points": "490,400",
-              "chg": {
-                "points": -12000
-              }
+              "points": "490,400"
             },
             {
               "rank": 13,
               "name": "克里斯·沃克林",
               "en": "Chris Wakelin",
               "country": "英格兰",
-              "points": "482,350",
-              "chg": {
-                "points": -7800
-              }
+              "points": "482,350"
             },
             {
               "rank": 14,
               "name": "常冰玉",
               "en": "Chang Bingyu",
               "country": "中国",
-              "points": "451,100",
-              "chg": {
-                "rank": 1,
-                "points": 5400
-              }
+              "points": "451,100"
             },
             {
               "rank": 15,
               "name": "肖国栋",
               "en": "Xiao Guodong",
               "country": "中国",
-              "points": "449,400",
-              "chg": {
-                "rank": -1,
-                "points": -21000
-              }
+              "points": "449,400"
             },
             {
               "rank": 16,
               "name": "Zhou Yuelong",
               "country": "中国",
-              "points": "402,300",
-              "isNew": true
+              "points": "402,300"
             }
           ],
           "compared": true
@@ -1972,11 +1936,7 @@ window.SPORTS_RANKINGS = {
                   "y": "2026",
                   "e": "Scottish Open"
                 }
-              ],
-              "chg": {
-                "rank": 1,
-                "wins": 1
-              }
+              ]
             },
             {
               "rank": 4,
@@ -1997,10 +1957,7 @@ window.SPORTS_RANKINGS = {
                   "y": "2016",
                   "e": "Scottish Open"
                 }
-              ],
-              "chg": {
-                "rank": -1
-              }
+              ]
             },
             {
               "rank": 5,
