@@ -235,20 +235,31 @@ async function championsFrom(list) {
    所以按表头定位列，找不到 Outcome 列时退回第一列；年份列缺失时退回第 3 列。 */
 async function wikiTitles(wiki) {
   const html = await get(`https://en.wikipedia.org/wiki/${wiki}`);
+  let seg = "";
   const m = html.match(/<h[23][^>]*id="Ranking_finals[^"]*"[^>]*>[\s\S]*?<\/h[23]>/);
-  if (!m) throw new Error("找不到 Ranking finals 小节");
-  const seg = html.slice(m.index + m[0].length);
+  if (m) {
+    seg = html.slice(m.index + m[0].length);
+  } else {
+    for (const h of html.matchAll(/<h[23][^>]*>[\s\S]*?<\/h[23]>/g)) {
+      const t = stripTags(h[0]).toLowerCase();
+      if (/^ranking finals\b/.test(t)) { seg = html.slice(h.index + h[0].length); break; }
+    }
+  }
+  if (!seg) throw new Error("找不到 Ranking finals 小节");
   for (const t of tables(seg)) {
-    const head = stripTags(t.slice(0, 2000));
-    if (!/Championship|Tournament/.test(head) || !/Opponent/.test(head) || !/Score/.test(head)) continue;
     const rows = rowsOf(t);
     if (rows.length < 2) continue;
-    const cols = rows[0].map((h) => h.toLowerCase());
+    const hi = rows.findIndex((r) => {
+      const s = r.join(" ");
+      return /Championship|Tournament/i.test(s) && /Opponent/i.test(s) && /Score/i.test(s);
+    });
+    if (hi < 0) continue;
+    const cols = rows[hi].map((h) => h.toLowerCase());
     const iOutcome = cols.findIndex((h) => /outcome|result/.test(h));
     const iYear = cols.findIndex((h) => /^(year|season)$/.test(h));
     const iEvent = cols.findIndex((h) => /championship|tournament/.test(h));
     const out = [];
-    for (const c of rows.slice(1)) {
+    for (const c of rows.slice(hi + 1)) {
       const outcome = String(iOutcome >= 0 ? c[iOutcome] : c[0] || "").trim().toLowerCase();
       if (outcome !== "winner" && outcome !== "won") continue;
       const y = c[iYear >= 0 ? iYear : 2];
@@ -262,10 +273,15 @@ async function wikiTitles(wiki) {
 
 /* 用映射里的条目，再退回「姓名」和「姓名_(snooker)」两种常见写法 */
 async function titlesFor(name) {
+  const slug = name.replace(/ /g, "_");
+  const parts = name.split(" ").filter(Boolean);
+  // 带中间名的（Mark J Williams）另外试一次去掉中间名
+  const short = parts.length > 2 ? `${parts[0]}_${parts[parts.length - 1]}` : slug;
   const cands = [];
   if (names.wikiTitles && names.wikiTitles[name]) cands.push(names.wikiTitles[name]);
-  cands.push(name.replace(/ /g, "_"));
-  cands.push(name.replace(/ /g, "_") + "_(snooker)");
+  // 维基把不少斯诺克球员从 (snooker) 改名成了 (snooker player)，两种都试
+  cands.push(slug + "_(snooker_player)", slug + "_(snooker)", slug);
+  if (short !== slug) cands.push(short + "_(snooker_player)", short + "_(snooker)", short);
   let lastErr;
   const tried = new Set();
   for (const c of cands) {
