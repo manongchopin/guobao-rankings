@@ -19,7 +19,7 @@
 
    fetchedAt 是本地抓取时间；榜单"截至"时点写在各自 section.note 里。 */
 window.SPORTS_RANKINGS = {
-  "fetchedAt": "2026-12-22T01:32:06.578Z",
+  "fetchedAt": "2026-12-22T01:47:21.923Z",
   "panels": {
     "snooker": {
       "id": "snooker",
@@ -238,7 +238,8 @@ window.SPORTS_RANKINGS = {
               "rank": 7,
               "name": "斯蒂芬·亨德利",
               "en": "Stephen Hendry",
-              "total": "777"
+              "total": "777",
+              "retired": true
             },
             {
               "rank": 8,
@@ -339,7 +340,8 @@ window.SPORTS_RANKINGS = {
               "rank": 3,
               "name": "斯蒂芬·亨德利",
               "en": "Stephen Hendry",
-              "c147": 11
+              "c147": 11,
+              "retired": true
             },
             {
               "rank": 4,
@@ -777,7 +779,8 @@ window.SPORTS_RANKINGS = {
                   "y": "2005",
                   "e": "Malta Cup (4)"
                 }
-              ]
+              ],
+              "retired": true
             },
             {
               "rank": 3,
@@ -1176,7 +1179,8 @@ window.SPORTS_RANKINGS = {
                   "y": "1995",
                   "e": "Welsh Open (2)"
                 }
-              ]
+              ],
+              "retired": true
             },
             {
               "rank": 6,
@@ -1857,7 +1861,8 @@ window.SPORTS_RANKINGS = {
                   "y": "2012",
                   "e": "China Open (2)"
                 }
-              ]
+              ],
+              "retired": true
             },
             {
               "rank": 15,
@@ -1902,7 +1907,8 @@ window.SPORTS_RANKINGS = {
                   "y": "1996",
                   "e": "European Open (3)"
                 }
-              ]
+              ],
+              "retired": true
             },
             {
               "rank": 16,
