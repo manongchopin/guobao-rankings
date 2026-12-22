@@ -164,9 +164,10 @@ window.SPORTS_RANKINGS = {
             },
             {
               "rank": 16,
-              "name": "Zhou Yuelong",
+              "name": "周跃龙",
               "country": "中国",
-              "points": "402,300"
+              "points": "402,300",
+              "en": "Zhou Yuelong"
             }
           ],
           "compared": true
