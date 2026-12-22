@@ -35,6 +35,8 @@ async function get(url) {
 
 function decode(s) {
   return String(s)
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(parseInt(n, 10)))
     .replace(/&nbsp;/g, " ")
     .replace(/&amp;/g, "&")
     .replace(/&lt;/g, "<")
@@ -45,8 +47,39 @@ function decode(s) {
     .trim();
 }
 
+/* 清理 HTML 标签。维基的 Parsoid 输出会在 data-mw 属性里塞模板 JSON，
+   属性值本身含有 ">"；用 /<[^>]+>/ 会在属性中间截断，把 JSON 片段漏进正文。
+   这里按引号成对地跳到标签真正的结尾。 */
 function stripTags(s) {
-  return decode(String(s).replace(/<[^>]+>/g, " "));
+  const html = String(s);
+  let out = "";
+  let i = 0;
+  while (i < html.length) {
+    const ch = html[i];
+    if (ch !== "<") { out += ch; i++; continue; }
+    if (html.startsWith("<!--", i)) {
+      const end = html.indexOf("-->", i + 4);
+      i = end === -1 ? html.length : end + 3;
+      out += " ";
+      continue;
+    }
+    let j = i + 1;
+    let quote = null;
+    while (j < html.length) {
+      const c = html[j];
+      if (quote) {
+        if (c === quote) quote = null;
+      } else if (c === '"' || c === "'") {
+        quote = c;
+      } else if (c === ">") {
+        break;
+      }
+      j++;
+    }
+    i = j < html.length ? j + 1 : html.length;
+    out += " ";
+  }
+  return decode(out);
 }
 
 function tables(html) {
