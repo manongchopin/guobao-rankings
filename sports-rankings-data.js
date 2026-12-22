@@ -19,7 +19,7 @@
 
    fetchedAt 是本地抓取时间；榜单"截至"时点写在各自 section.note 里。 */
 window.SPORTS_RANKINGS = {
-  "fetchedAt": "2026-12-21T20:30:24.678Z",
+  "fetchedAt": "2026-12-22T01:32:06.578Z",
   "panels": {
     "snooker": {
       "id": "snooker",
@@ -165,9 +165,9 @@ window.SPORTS_RANKINGS = {
             {
               "rank": 16,
               "name": "周跃龙",
+              "en": "Zhou Yuelong",
               "country": "中国",
-              "points": "402,300",
-              "en": "Zhou Yuelong"
+              "points": "402,300"
             }
           ],
           "compared": true
@@ -550,7 +550,7 @@ window.SPORTS_RANKINGS = {
                 },
                 {
                   "y": "2012",
-                  "e": "German Masters The German Masters is a continuation of the German Open under a different name</span>\"}]]}'>(2)"
+                  "e": "German Masters (2)"
                 },
                 {
                   "y": "2012",
@@ -1183,7 +1183,117 @@ window.SPORTS_RANKINGS = {
               "name": "马克·威廉姆斯",
               "en": "Mark J Williams",
               "span": "1996-2025",
-              "wins": 27
+              "wins": 27,
+              "titles": [
+                {
+                  "y": "1996",
+                  "e": "Welsh Open"
+                },
+                {
+                  "y": "1996",
+                  "e": "Grand Prix"
+                },
+                {
+                  "y": "1997",
+                  "e": "British Open"
+                },
+                {
+                  "y": "1998",
+                  "e": "Irish Open"
+                },
+                {
+                  "y": "1999",
+                  "e": "Welsh Open (2)"
+                },
+                {
+                  "y": "1999",
+                  "e": "Thailand Masters"
+                },
+                {
+                  "y": "1999",
+                  "e": "UK Championship"
+                },
+                {
+                  "y": "2000",
+                  "e": "Thailand Masters (2)"
+                },
+                {
+                  "y": "2000",
+                  "e": "World Snooker Championship"
+                },
+                {
+                  "y": "2000",
+                  "e": "Grand Prix (2)"
+                },
+                {
+                  "y": "2002",
+                  "e": "China Open"
+                },
+                {
+                  "y": "2002",
+                  "e": "Thailand Masters (3)"
+                },
+                {
+                  "y": "2002",
+                  "e": "UK Championship (2)"
+                },
+                {
+                  "y": "2003",
+                  "e": "World Snooker Championship (2)"
+                },
+                {
+                  "y": "2003",
+                  "e": "LG Cup (3)"
+                },
+                {
+                  "y": "2006",
+                  "e": "China Open (2)"
+                },
+                {
+                  "y": "2010",
+                  "e": "China Open (3)"
+                },
+                {
+                  "y": "2011",
+                  "e": "German Masters"
+                },
+                {
+                  "y": "2017",
+                  "e": "Northern Ireland Open"
+                },
+                {
+                  "y": "2018",
+                  "e": "German Masters (2)"
+                },
+                {
+                  "y": "2018",
+                  "e": "World Snooker Championship (3)"
+                },
+                {
+                  "y": "2018",
+                  "e": "World Open"
+                },
+                {
+                  "y": "2021",
+                  "e": "WST Pro Series"
+                },
+                {
+                  "y": "2021",
+                  "e": "British Open (2)"
+                },
+                {
+                  "y": "2023",
+                  "e": "British Open (3)"
+                },
+                {
+                  "y": "2024",
+                  "e": "Tour Championship"
+                },
+                {
+                  "y": "2025",
+                  "e": "Xi'an Grand Prix"
+                }
+              ]
             },
             {
               "rank": 7,
@@ -1214,7 +1324,7 @@ window.SPORTS_RANKINGS = {
                 },
                 {
                   "y": "2010",
-                  "e": "(3)</small> !\" about=\"#mwt727\" typeof=\"mw:Transclusion\" id=\"mwBio\" data-mw='{\"parts\":[{\"template\":{\"target\":{\"wt\":\"sort\",\"href\":\"./Template:Sort\"},\"params\":{\"1\":{\"wt\":\"Grand Prix <small>(3)</small>\"},\"2\":{\"wt\":\"[[World Open (snooker)|World Open]] <small>(3)</small>\"}},\"i\":0}}]}'> World Open (3)"
+                  "e": "World Open (3)"
                 },
                 {
                   "y": "2013",
@@ -1546,7 +1656,57 @@ window.SPORTS_RANKINGS = {
               "name": "马克·艾伦",
               "en": "Mark Allen",
               "span": "2012-2025",
-              "wins": 12
+              "wins": 12,
+              "titles": [
+                {
+                  "y": "2012",
+                  "e": "World Open"
+                },
+                {
+                  "y": "2013",
+                  "e": "World Open (2)"
+                },
+                {
+                  "y": "2016",
+                  "e": "Players Tour Championship Finals"
+                },
+                {
+                  "y": "2018",
+                  "e": "International Championship"
+                },
+                {
+                  "y": "2018",
+                  "e": "Scottish Open"
+                },
+                {
+                  "y": "2021",
+                  "e": "Northern Ireland Open"
+                },
+                {
+                  "y": "2022",
+                  "e": "Northern Ireland Open (2)"
+                },
+                {
+                  "y": "2022",
+                  "e": "UK Championship"
+                },
+                {
+                  "y": "2023",
+                  "e": "World Grand Prix"
+                },
+                {
+                  "y": "2023",
+                  "e": "Snooker Shoot Out"
+                },
+                {
+                  "y": "2024",
+                  "e": "Players Championship"
+                },
+                {
+                  "y": "2025",
+                  "e": "English Open"
+                }
+              ]
             },
             {
               "rank": 12,
