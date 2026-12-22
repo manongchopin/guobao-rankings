@@ -617,6 +617,8 @@ const DEFAULT_HEADER = `/* 体育排名：榜单数据（由 scripts/update-spor
 
 `;
 
+const RETIRED = new Set(names.retiredPlayers || []);
+
 const prev = await loadPrev();
 const prevData = prev.data || { fetchedAt: "", panels: {} };
 const fresh = { snooker: [], tennis: [] };
@@ -627,6 +629,9 @@ for (const [panel, key, meta, fn] of SPEC) {
   try {
     const rows = await fn();
     if (!Array.isArray(rows) || !rows.length) throw new Error("返回空数据");
+    for (const r of rows) {
+      if (RETIRED.has(r.en || r.name)) r.retired = true;
+    }
     fresh[panel].push({ key, ...meta, ...(key === "china" ? { note: `合计 ${rows.reduce((s, r) => s + (r.wins || 0), 0)} 个排名赛冠军。点击球员名可展开其全部冠军（年份 + 赛事）。` } : {}), rows });
     console.log(`  ✓ ${key}  ${rows.length} 行`);
   } catch (e) {
