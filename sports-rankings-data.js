@@ -19,7 +19,7 @@
 
    fetchedAt 是本地抓取时间；榜单"截至"时点写在各自 section.note 里。 */
 window.SPORTS_RANKINGS = {
-  "fetchedAt": "2027-01-01T04:20:57.765Z",
+  "fetchedAt": "2027-01-01T14:03:31.185Z",
   "panels": {
     "snooker": {
       "id": "snooker",
